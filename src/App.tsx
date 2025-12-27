@@ -4,6 +4,10 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
+import AIToolsPage from "./pages/AIToolsPage";
+import ResponsibleAIPage from "./pages/ResponsibleAIPage";
+import NewPracticeAreasPage from "./pages/NewPracticeAreasPage";
+import AIRisksPage from "./pages/AIRisksPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -16,7 +20,10 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/ai-tools" element={<AIToolsPage />} />
+          <Route path="/responsible-ai" element={<ResponsibleAIPage />} />
+          <Route path="/new-practice-areas" element={<NewPracticeAreasPage />} />
+          <Route path="/ai-risks" element={<AIRisksPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
