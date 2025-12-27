@@ -1,0 +1,67 @@
+import { Mail, Phone, Award, Briefcase } from "lucide-react";
+import { motion } from "framer-motion";
+
+const ProfileCard = () => {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ delay: 0.3, duration: 0.6 }}
+      className="bg-card rounded-2xl shadow-xl overflow-hidden card-gradient border border-border"
+    >
+      <div className="hero-gradient p-6 text-center">
+        <div className="w-24 h-24 mx-auto rounded-full bg-secondary flex items-center justify-center mb-4 gold-glow">
+          <span className="text-secondary-foreground font-serif text-3xl font-bold">UM</span>
+        </div>
+        <h2 className="font-serif text-2xl font-bold text-primary-foreground">CA. Uttam Modi</h2>
+        <p className="text-primary-foreground/90 text-sm mt-1">AI Advisor, FCA, B.Com, C-FAFD, CCA</p>
+      </div>
+      
+      <div className="p-6 space-y-4">
+        <div className="flex items-center gap-3 text-foreground">
+          <div className="w-10 h-10 rounded-lg bg-muted flex items-center justify-center">
+            <Award className="w-5 h-5 text-primary" />
+          </div>
+          <div>
+            <p className="text-xs text-muted-foreground">Qualifications</p>
+            <p className="font-medium text-sm">FCA, B.Com, C-FAFD, CCA</p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-3 text-foreground">
+          <div className="w-10 h-10 rounded-lg bg-muted flex items-center justify-center">
+            <Briefcase className="w-5 h-5 text-primary" />
+          </div>
+          <div>
+            <p className="text-xs text-muted-foreground">Specialization</p>
+            <p className="font-medium text-sm">AI Advisory for CAs</p>
+          </div>
+        </div>
+
+        <div className="border-t border-border pt-4 space-y-3">
+          <a 
+            href="tel:+916376484217" 
+            className="flex items-center gap-3 text-foreground hover:text-primary transition-colors group"
+          >
+            <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+              <Phone className="w-5 h-5 text-primary" />
+            </div>
+            <span className="text-sm font-medium">+91 6376484217</span>
+          </a>
+
+          <a 
+            href="mailto:umco.info@gmail.com" 
+            className="flex items-center gap-3 text-foreground hover:text-primary transition-colors group"
+          >
+            <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+              <Mail className="w-5 h-5 text-primary" />
+            </div>
+            <span className="text-sm font-medium">umco.info@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </motion.div>
+  );
+};
+
+export default ProfileCard;
