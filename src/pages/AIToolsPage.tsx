@@ -176,7 +176,7 @@ const AIToolsPage = () => {
                   </Badge>
                 </h2>
 
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                   {tools.map((tool, toolIndex) => (
                     <motion.div
                       key={tool.id}
@@ -190,15 +190,28 @@ const AIToolsPage = () => {
                         <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors mb-2">
                           {tool.name}
                         </h3>
-                        <p className="text-muted-foreground text-sm flex-1 mb-4">
+                        <p className="text-muted-foreground text-sm mb-3">
                           {tool.description}
                         </p>
+                        {tool.useCases && tool.useCases.length > 0 && (
+                          <div className="mb-4 flex-1">
+                            <h4 className="text-xs font-semibold text-primary mb-2">Use Cases for CAs:</h4>
+                            <ul className="space-y-1">
+                              {tool.useCases.slice(0, 4).map((useCase, idx) => (
+                                <li key={idx} className="flex items-start gap-2 text-muted-foreground text-xs">
+                                  <div className="w-1 h-1 rounded-full bg-secondary mt-1.5 flex-shrink-0" />
+                                  {useCase}
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
                         {tool.link && tool.link !== "#" && (
                           <a
                             href={tool.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 text-primary text-sm font-medium hover:underline"
+                            className="inline-flex items-center gap-2 text-primary text-sm font-medium hover:underline mt-auto"
                           >
                             Visit Tool
                             <ExternalLink className="w-3 h-3" />

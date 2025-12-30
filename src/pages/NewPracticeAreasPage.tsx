@@ -1,11 +1,27 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { Lightbulb, TrendingUp, ArrowRight } from "lucide-react";
+import { Lightbulb, TrendingUp, ArrowRight, Cpu, Briefcase, Sparkles } from "lucide-react";
 import Layout from "@/components/Layout";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { practiceAreas } from "@/data/practiceAreas";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { practiceAreas, practiceAreaCategories } from "@/data/practiceAreas";
 
 const NewPracticeAreasPage = () => {
+  const [activeTab, setActiveTab] = useState("all");
+
+  const filteredAreas = activeTab === "all" 
+    ? practiceAreas 
+    : practiceAreas.filter(area => area.category === activeTab);
+
+  const getCategoryIcon = (category: string) => {
+    switch(category) {
+      case "ai-era": return <Cpu className="w-4 h-4" />;
+      case "emerging": return <Sparkles className="w-4 h-4" />;
+      default: return <Briefcase className="w-4 h-4" />;
+    }
+  };
+
   return (
     <Layout>
       {/* Hero */}
@@ -69,16 +85,32 @@ const NewPracticeAreasPage = () => {
             className="text-center mb-12"
           >
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground mb-4">
-              19 Emerging Practice Areas
+              {practiceAreas.length} Practice Areas for CAs
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              Comprehensive analysis of high-value practice areas where CAs can establish 
-              lucrative and high-impact services.
+            <p className="text-muted-foreground max-w-2xl mx-auto mb-8">
+              Comprehensive analysis of high-value practice areas including AI Era services where CAs can establish lucrative and high-impact services.
             </p>
+
+            <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
+              <TabsList className="grid grid-cols-2 md:grid-cols-4 gap-2 h-auto bg-transparent">
+                <TabsTrigger value="all" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+                  All ({practiceAreas.length})
+                </TabsTrigger>
+                <TabsTrigger value="traditional" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+                  <Briefcase className="w-3 h-3 mr-1" /> Core ({practiceAreas.filter(a => a.category === "traditional").length})
+                </TabsTrigger>
+                <TabsTrigger value="emerging" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+                  <Sparkles className="w-3 h-3 mr-1" /> Emerging ({practiceAreas.filter(a => a.category === "emerging").length})
+                </TabsTrigger>
+                <TabsTrigger value="ai-era" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
+                  <Cpu className="w-3 h-3 mr-1" /> AI Era ({practiceAreas.filter(a => a.category === "ai-era").length})
+                </TabsTrigger>
+              </TabsList>
+            </Tabs>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {practiceAreas.map((area, index) => (
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+            {filteredAreas.map((area, index) => (
               <motion.div
                 key={area.id}
                 initial={{ opacity: 0, y: 20 }}
