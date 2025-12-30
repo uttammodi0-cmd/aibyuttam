@@ -85,7 +85,7 @@ const Index = () => {
                   </Button>
                 </Link>
                 <Link to="/responsible-ai">
-                  <Button size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
+                  <Button size="lg" className="bg-secondary/20 border border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground transition-all duration-300">
                     Responsible AI Guide
                   </Button>
                 </Link>
