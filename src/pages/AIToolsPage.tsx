@@ -33,7 +33,15 @@ const AIToolsPage = () => {
       }
       grouped[tool.category].push(tool);
     });
-    return grouped;
+    
+    // Sort categories according to aiToolCategories order
+    const sortedEntries = Object.entries(grouped).sort(([catA], [catB]) => {
+      const indexA = aiToolCategories.indexOf(catA);
+      const indexB = aiToolCategories.indexOf(catB);
+      return indexA - indexB;
+    });
+    
+    return Object.fromEntries(sortedEntries);
   }, [filteredTools]);
 
   const clearFilters = () => {
