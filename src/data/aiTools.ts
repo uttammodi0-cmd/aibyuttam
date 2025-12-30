@@ -8,29 +8,29 @@ export interface AITool {
 }
 
 export const aiToolCategories = [
-  "Core Accounting & Bookkeeping",
-  "Invoice & Accounts Payable Automation",
-  "Tax Compliance & GST Management",
-  "Document Processing & Contract Analysis",
-  "Financial Analysis & Forecasting",
-  "Data Visualization & Business Intelligence",
-  "Expense Management & Reporting",
-  "Audit & Compliance",
-  "Fraud Detection & Risk Management",
-  "Legal Research & Compliance (India)",
-  "Client Relationship Management",
-  "Knowledge Management",
-  "Time Tracking & Billing",
-  "Business Valuation",
   "General AI Assistants & LLM Platforms",
   "AI Writing, Content & Documentation",
   "Presentation & Design Tools",
-  "Email & Communication",
-  "Scheduling & Calendar Optimization",
+  "Data Visualization & Business Intelligence",
+  "Core Accounting & Bookkeeping",
+  "Audit & Compliance",
+  "Financial Analysis & Forecasting",
+  "Tax Compliance & GST Management",
+  "Fraud Detection & Risk Management",
+  "Business Valuation",
+  "Invoice & Accounts Payable Automation",
+  "Legal Research & Compliance (India)",
   "Workflow Automation & Integration",
-  "Specialized & Emerging Tools",
-  "Research & Analysis Tools",
+  "Expense Management & Reporting",
+  "Document Processing & Contract Analysis",
+  "Email & Communication",
+  "Time Tracking & Billing",
+  "Client Relationship Management",
+  "Knowledge Management",
   "Advanced Analytics & Intelligence",
+  "Research & Analysis Tools",
+  "Scheduling & Calendar Optimization",
+  "Specialized & Emerging Tools",
 ];
 
 export const aiTools: AITool[] = [
@@ -63,7 +63,7 @@ export const aiTools: AITool[] = [
   // Tax Compliance & GST Management
   { id: 24, name: "TaxGPT", description: "AI tax research, form analysis, and complex tax questions (99% time savings)", category: "Tax Compliance & GST Management", link: "https://taxgpt.com", useCases: ["Complex tax query resolution", "Tax form preparation assistance", "Multi-jurisdiction tax research", "Tax planning scenario analysis"] },
   { id: 25, name: "AI Accountant", description: "Automates OCR, tax calculation, ledger mapping for Tally & Zoho", category: "Tax Compliance & GST Management", useCases: ["Automated tax computation", "Ledger mapping for GST", "TDS/TCS calculations", "Tax audit preparation support"] },
-  { id: 26, name: "Ankpal", description: "ICAI-approved tool for bookkeeping, GST, TDS handling", category: "Tax Compliance & GST Management", link: "https://ankpal.com", useCases: ["GST return preparation and filing", "TDS compliance and returns", "26AS reconciliation", "Tax audit documentation"] },
+  { id: 26, name: "Ankpal", description: "ICAI recognized tool for bookkeeping, GST, TDS handling", category: "Tax Compliance & GST Management", link: "https://ankpal.com", useCases: ["GST return preparation and filing", "TDS compliance and returns", "26AS reconciliation", "Tax audit documentation"] },
   { id: 27, name: "Sphere", description: "AI tax code assignment, nexus forecasting, multi-jurisdiction compliance", category: "Tax Compliance & GST Management", link: "https://sphere.tax", useCases: ["Sales tax automation", "Nexus determination", "Multi-state compliance", "Tax rate determination"] },
   { id: 28, name: "Kintsugi", description: "AI tax compliance with code assignment and regulatory tracking", category: "Tax Compliance & GST Management", link: "https://kintsugi.com", useCases: ["Real-time tax rate updates", "Regulatory change tracking", "Automated tax filings", "Compliance monitoring"] },
 
@@ -248,4 +248,10 @@ export const aiTools: AITool[] = [
   { id: 168, name: "Datarails", description: "FP&A with budget tracking and forecasting", category: "Advanced Analytics & Intelligence", link: "https://datarails.com", useCases: ["Excel-based FP&A", "Budget consolidation", "Variance analysis", "Rolling forecasts"] },
   { id: 169, name: "Vena Copilot", description: "AI variance analysis in Excel", category: "Advanced Analytics & Intelligence", link: "https://venasolutions.com", useCases: ["Excel variance analysis", "Budget vs actual", "Financial modeling", "Reporting automation"] },
   { id: 170, name: "AlphaSense", description: "Competitive intelligence and sentiment analysis", category: "Advanced Analytics & Intelligence", link: "https://alpha-sense.com", useCases: ["Competitive intelligence", "Earnings call analysis", "Market research", "Investment due diligence"] },
+
+  // Time Tracking & Attendance
+  { id: 171, name: "My Hazri", description: "AI-powered attendance and HR management system for Indian businesses", category: "Time Tracking & Billing", link: "https://myhazri.com", useCases: ["Employee attendance tracking and management", "Payroll processing integration", "Leave management and approval workflows", "Staff productivity monitoring and reporting"] },
+
+  // Scheduling & Meeting Tools
+  { id: 172, name: "MyMeet.io", description: "AI-powered meeting scheduling and video conferencing platform", category: "Scheduling & Calendar Optimization", link: "https://mymeet.io", useCases: ["Client meeting scheduling and coordination", "Virtual consultation sessions with clients", "Team collaboration and remote meetings", "Meeting recording and transcription for documentation"] },
 ];
