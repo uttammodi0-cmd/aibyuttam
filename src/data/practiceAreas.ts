@@ -5,9 +5,11 @@ export interface PracticeArea {
   keyServices: string[];
   revenueRange?: string;
   icon: string;
+  category?: "traditional" | "ai-era" | "emerging";
 }
 
 export const practiceAreas: PracticeArea[] = [
+  // Traditional & Emerging Practice Areas
   {
     id: 1,
     title: "Virtual CFO Services",
@@ -20,7 +22,8 @@ export const practiceAreas: PracticeArea[] = [
       "Business valuations and investor readiness"
     ],
     revenueRange: "₹15,000 - ₹50,000+ per month",
-    icon: "💼"
+    icon: "💼",
+    category: "traditional"
   },
   {
     id: 2,
@@ -34,7 +37,8 @@ export const practiceAreas: PracticeArea[] = [
       "Carbon credit mechanisms advisory"
     ],
     revenueRange: "₹2 - ₹10 lakhs per engagement",
-    icon: "🌱"
+    icon: "🌱",
+    category: "traditional"
   },
   {
     id: 3,
@@ -48,7 +52,8 @@ export const practiceAreas: PracticeArea[] = [
       "Due diligence on complex transactions"
     ],
     revenueRange: "₹1 - ₹50 lakhs per investigation",
-    icon: "🔍"
+    icon: "🔍",
+    category: "traditional"
   },
   {
     id: 4,
@@ -62,7 +67,8 @@ export const practiceAreas: PracticeArea[] = [
       "Purchase price allocation"
     ],
     revenueRange: "₹1 - ₹100 lakhs per engagement",
-    icon: "📊"
+    icon: "📊",
+    category: "traditional"
   },
   {
     id: 5,
@@ -76,7 +82,8 @@ export const practiceAreas: PracticeArea[] = [
       "Performance metrics and MIS design"
     ],
     revenueRange: "₹3 - ₹20 lakhs per project",
-    icon: "🎯"
+    icon: "🎯",
+    category: "traditional"
   },
   {
     id: 6,
@@ -90,7 +97,8 @@ export const practiceAreas: PracticeArea[] = [
       "Operational efficiency evaluation"
     ],
     revenueRange: "₹10 - ₹50+ lakhs per transaction",
-    icon: "📋"
+    icon: "📋",
+    category: "traditional"
   },
   {
     id: 7,
@@ -104,7 +112,8 @@ export const practiceAreas: PracticeArea[] = [
       "TP dispute resolution"
     ],
     revenueRange: "₹2 - ₹10 lakhs per study",
-    icon: "🌐"
+    icon: "🌐",
+    category: "traditional"
   },
   {
     id: 8,
@@ -118,7 +127,8 @@ export const practiceAreas: PracticeArea[] = [
       "Quarterly monitoring and reporting"
     ],
     revenueRange: "₹5,000 - ₹1,00,000+ per month",
-    icon: "✅"
+    icon: "✅",
+    category: "traditional"
   },
   {
     id: 9,
@@ -132,7 +142,8 @@ export const practiceAreas: PracticeArea[] = [
       "Business continuity planning"
     ],
     revenueRange: "₹3 - ₹20 lakhs per engagement",
-    icon: "🛡️"
+    icon: "🛡️",
+    category: "traditional"
   },
   {
     id: 10,
@@ -146,7 +157,8 @@ export const practiceAreas: PracticeArea[] = [
       "Government schemes and grants guidance"
     ],
     revenueRange: "Monthly retainers + milestone fees",
-    icon: "🚀"
+    icon: "🚀",
+    category: "traditional"
   },
   {
     id: 11,
@@ -160,7 +172,8 @@ export const practiceAreas: PracticeArea[] = [
       "Post-closing integration"
     ],
     revenueRange: "₹15 - ₹100+ lakhs per transaction",
-    icon: "🤝"
+    icon: "🤝",
+    category: "traditional"
   },
   {
     id: 12,
@@ -174,7 +187,8 @@ export const practiceAreas: PracticeArea[] = [
       "Commercialization strategy"
     ],
     revenueRange: "₹1 - ₹15 lakhs per engagement",
-    icon: "💡"
+    icon: "💡",
+    category: "traditional"
   },
   {
     id: 13,
@@ -188,7 +202,8 @@ export const practiceAreas: PracticeArea[] = [
       "Internal controls assessment"
     ],
     revenueRange: "Project-based fees",
-    icon: "📝"
+    icon: "📝",
+    category: "traditional"
   },
   {
     id: 14,
@@ -202,7 +217,8 @@ export const practiceAreas: PracticeArea[] = [
       "Tax compliance and optimization review"
     ],
     revenueRange: "₹1 - ₹5 lakhs per engagement",
-    icon: "💊"
+    icon: "💊",
+    category: "traditional"
   },
   {
     id: 15,
@@ -216,7 +232,8 @@ export const practiceAreas: PracticeArea[] = [
       "Reasonable assurance on disclosures"
     ],
     revenueRange: "₹5 - ₹25 lakhs per engagement",
-    icon: "🌍"
+    icon: "🌍",
+    category: "traditional"
   },
   {
     id: 16,
@@ -230,7 +247,8 @@ export const practiceAreas: PracticeArea[] = [
       "Distressed asset valuation"
     ],
     revenueRange: "Fixed fees + ancillary services",
-    icon: "🔄"
+    icon: "🔄",
+    category: "traditional"
   },
   {
     id: 17,
@@ -244,7 +262,8 @@ export const practiceAreas: PracticeArea[] = [
       "Regulatory filing and reporting"
     ],
     revenueRange: "Emerging practice area",
-    icon: "₿"
+    icon: "₿",
+    category: "traditional"
   },
   {
     id: 18,
@@ -258,7 +277,8 @@ export const practiceAreas: PracticeArea[] = [
       "REIT and real estate fund valuations"
     ],
     revenueRange: "₹2 - ₹20 lakhs per engagement",
-    icon: "🏢"
+    icon: "🏢",
+    category: "traditional"
   },
   {
     id: 19,
@@ -272,6 +292,180 @@ export const practiceAreas: PracticeArea[] = [
       "Automated reporting infrastructure"
     ],
     revenueRange: "Advisory + ongoing retainers",
-    icon: "📈"
+    icon: "📈",
+    category: "traditional"
+  },
+  {
+    id: 20,
+    title: "Corporate Social Responsibility (CSR) Auditor",
+    description: "Provide CSR audit and assurance services to ensure compliance with Section 135 of Companies Act 2013 and CSR Rules.",
+    keyServices: [
+      "CSR policy formulation and review",
+      "CSR expenditure verification and audit",
+      "Impact assessment of CSR activities",
+      "CSR committee advisory",
+      "Annual CSR report preparation"
+    ],
+    revenueRange: "₹1 - ₹10 lakhs per engagement",
+    icon: "🤲",
+    category: "emerging"
+  },
+  {
+    id: 21,
+    title: "Independent Directorship",
+    description: "Serve as Independent Directors on company boards providing unbiased oversight, strategic guidance, and governance expertise.",
+    keyServices: [
+      "Board governance and oversight",
+      "Audit committee participation",
+      "Risk management advisory",
+      "Related party transaction review",
+      "Strategic decision support"
+    ],
+    revenueRange: "Sitting fees + commission",
+    icon: "👔",
+    category: "emerging"
+  },
+
+  // AI Era Practice Areas
+  {
+    id: 22,
+    title: "AI Implementation & Tool Integration Consulting",
+    description: "Assist clients in evaluating and implementing AI tools like ChatGPT, Excel Copilot, and specialized accounting software to automate finance functions.",
+    keyServices: [
+      "AI tool evaluation and selection",
+      "Implementation roadmap development",
+      "Change management and training",
+      "ROI validation and measurement",
+      "Process automation design"
+    ],
+    revenueRange: "₹5 - ₹50 lakhs per project",
+    icon: "🤖",
+    category: "ai-era"
+  },
+  {
+    id: 23,
+    title: "Digital Transformation Advisory",
+    description: "Help organizations redesign their entire finance function architecture around digital-first processes and cloud-based solutions.",
+    keyServices: [
+      "Technology infrastructure assessment",
+      "Cloud migration strategy",
+      "Process automation consulting",
+      "Digital maturity benchmarking",
+      "Multi-year transformation roadmaps"
+    ],
+    revenueRange: "₹10 - ₹100+ lakhs per engagement",
+    icon: "💻",
+    category: "ai-era"
+  },
+  {
+    id: 24,
+    title: "RPA & Process Automation Consulting",
+    description: "Design and implement robotic process automation solutions for repetitive accounting tasks including data entry, reconciliation, and reporting.",
+    keyServices: [
+      "Process mapping and analysis",
+      "RPA tool selection and implementation",
+      "Bot development and deployment",
+      "Performance monitoring and optimization",
+      "Automation governance frameworks"
+    ],
+    revenueRange: "₹5 - ₹30 lakhs per project",
+    icon: "⚙️",
+    category: "ai-era"
+  },
+  {
+    id: 25,
+    title: "Cloud ERP Migration & Implementation",
+    description: "Guide organizations through transitions from legacy on-premise systems to cloud-based platforms like Oracle Cloud, SAP S/4HANA, and NetSuite.",
+    keyServices: [
+      "ERP vendor evaluation and selection",
+      "Data migration strategy and execution",
+      "Financial module configuration",
+      "User training and change management",
+      "Post-implementation support"
+    ],
+    revenueRange: "₹15 - ₹200+ lakhs per project",
+    icon: "☁️",
+    category: "ai-era"
+  },
+  {
+    id: 26,
+    title: "Fintech Compliance & Regulatory Advisory",
+    description: "Provide specialized compliance expertise to fintech companies navigating RBI, SEBI, and other regulatory frameworks.",
+    keyServices: [
+      "Payment systems compliance (PSS)",
+      "NBFC regulatory compliance",
+      "Investment platform regulations",
+      "Internal controls framework design",
+      "Regulatory examination preparation"
+    ],
+    revenueRange: "₹10 - ₹50+ lakhs per engagement",
+    icon: "📱",
+    category: "ai-era"
+  },
+  {
+    id: 27,
+    title: "Predictive Accounting & AI-Powered Analytics",
+    description: "Move beyond historical analysis to anticipate future financial scenarios using ML-powered forecasting and predictive modeling.",
+    keyServices: [
+      "Predictive financial modeling",
+      "AI-driven cash flow forecasting",
+      "Revenue prediction analytics",
+      "Risk scoring and early warning systems",
+      "Scenario-based strategic planning"
+    ],
+    revenueRange: "₹5 - ₹25 lakhs per engagement",
+    icon: "🔮",
+    category: "ai-era"
+  },
+  {
+    id: 28,
+    title: "Digital Forensics & Cyber Investigation",
+    description: "Combine forensic accounting with digital investigation capabilities to address cyber fraud, data breaches, and electronic evidence analysis.",
+    keyServices: [
+      "Electronic evidence recovery and analysis",
+      "Cyber fraud investigation",
+      "Data breach impact assessment",
+      "Blockchain transaction tracing",
+      "Expert witness for digital evidence"
+    ],
+    revenueRange: "₹5 - ₹75+ lakhs per investigation",
+    icon: "🔐",
+    category: "ai-era"
+  },
+  {
+    id: 29,
+    title: "AI Governance & Ethics Advisory",
+    description: "Help organizations establish responsible AI governance frameworks, algorithmic auditing, and bias detection in automated decision systems.",
+    keyServices: [
+      "AI ethics policy development",
+      "Algorithmic bias auditing",
+      "AI model governance frameworks",
+      "Regulatory compliance for AI systems",
+      "Transparent AI documentation"
+    ],
+    revenueRange: "₹3 - ₹20 lakhs per engagement",
+    icon: "⚖️",
+    category: "ai-era"
+  },
+  {
+    id: 30,
+    title: "Data Privacy & Protection Advisory",
+    description: "Provide compliance advisory for DPDP Act 2023, GDPR, and other data protection regulations applicable to Indian businesses.",
+    keyServices: [
+      "DPDP Act compliance assessment",
+      "Data protection impact assessments",
+      "Privacy policy development",
+      "Data mapping and classification",
+      "Breach response planning"
+    ],
+    revenueRange: "₹3 - ₹15 lakhs per engagement",
+    icon: "🔒",
+    category: "ai-era"
   }
+];
+
+export const practiceAreaCategories = [
+  { id: "traditional", label: "Core Practice Areas", description: "Established high-value practice areas for CAs" },
+  { id: "emerging", label: "Emerging Opportunities", description: "New roles and positions for chartered accountants" },
+  { id: "ai-era", label: "AI Era Services", description: "Technology-driven practice areas for the digital age" }
 ];
