@@ -1,4 +1,4 @@
-import { Mail, Phone, Award, Briefcase } from "lucide-react";
+import { Mail, Phone, Award, Briefcase, Facebook, Instagram, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 
 const ProfileCard = () => {
@@ -58,6 +58,36 @@ const ProfileCard = () => {
             </div>
             <span className="text-sm font-medium">umco.info@gmail.com</span>
           </a>
+        </div>
+
+        <div className="border-t border-border pt-4">
+          <p className="text-xs text-muted-foreground mb-3">Connect with me</p>
+          <div className="flex items-center gap-3">
+            <a 
+              href="https://www.facebook.com/share/1DEsjv9yuL/" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors group"
+            >
+              <Facebook className="w-5 h-5 text-primary group-hover:scale-110 transition-transform" />
+            </a>
+            <a 
+              href="https://www.instagram.com/ca_uttam_modi?utm_source=qr&igsh=MThsNHFlYzllZmZkeg==" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors group"
+            >
+              <Instagram className="w-5 h-5 text-primary group-hover:scale-110 transition-transform" />
+            </a>
+            <a 
+              href="https://www.linkedin.com/in/ca-uttam-modi-1a1223b0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors group"
+            >
+              <Linkedin className="w-5 h-5 text-primary group-hover:scale-110 transition-transform" />
+            </a>
+          </div>
         </div>
       </div>
     </motion.div>
