@@ -461,6 +461,143 @@ export const practiceAreas: PracticeArea[] = [
     revenueRange: "₹3 - ₹15 lakhs per engagement",
     icon: "🔒",
     category: "ai-era"
+  },
+
+  // Additional Emerging Practice Areas
+  {
+    id: 31,
+    title: "Start-up & Entrepreneur Services",
+    description: "India's startup ecosystem is spreading beyond metros. CAs can offer end-to-end support from incorporation to exit planning.",
+    keyServices: [
+      "Company incorporation & structuring",
+      "Funding compliance (FEMA, RBI)",
+      "ESOP advisory",
+      "Exit planning & valuations",
+      "Investor pitch & financial modeling"
+    ],
+    revenueRange: "₹1 - ₹10 lakhs per engagement",
+    icon: "🦄",
+    category: "emerging"
+  },
+  {
+    id: 32,
+    title: "Corporate Governance & Risk Management",
+    description: "Relevant for NGOs, Trusts, Societies, and small companies with audit requirements. CAs add value as internal assurance and governance consultants.",
+    keyServices: [
+      "Governance framework for NGOs/Trusts/Societies",
+      "Small company audit & compliance",
+      "Quality management implementation",
+      "Internal assurance consulting",
+      "Board advisory & governance reviews"
+    ],
+    revenueRange: "₹2 - ₹15 lakhs per engagement",
+    icon: "🏛️",
+    category: "emerging"
+  },
+  {
+    id: 33,
+    title: "Training, Workshops & Skill Development",
+    description: "Huge demand in Tier-2/3 cities for financial literacy and compliance training. Also builds your brand locally.",
+    keyServices: [
+      "GST basics workshops",
+      "Digital bookkeeping sessions",
+      "Tax planning seminars",
+      "Financial literacy classes",
+      "Corporate training programs"
+    ],
+    revenueRange: "₹5,000 - ₹50,000 per session",
+    icon: "🎓",
+    category: "emerging"
+  },
+  {
+    id: 34,
+    title: "Cloud Accounting & Outsourcing Services",
+    description: "Many small businesses look for cost-effective outsourced accounting. This becomes recurring revenue with scale.",
+    keyServices: [
+      "Monthly bookkeeping",
+      "Payroll processing",
+      "Reconciliation",
+      "Financial reporting",
+      "MIS & dashboard setup"
+    ],
+    revenueRange: "₹5,000 - ₹50,000+ per month",
+    icon: "☁️",
+    category: "emerging"
+  },
+  {
+    id: 35,
+    title: "Advisory for Government Schemes & Incentives",
+    description: "Small businesses and professionals often miss out on government benefits. This advisory is highly valued in smaller cities.",
+    keyServices: [
+      "MSME scheme advisory",
+      "Startup India registration & benefits",
+      "SIDBI loan facilitation",
+      "Subsidies & tax exemptions guidance",
+      "Government tender support"
+    ],
+    revenueRange: "₹25,000 - ₹2 lakhs per engagement",
+    icon: "🏗️",
+    category: "emerging"
+  },
+  {
+    id: 36,
+    title: "Internal Financial Controls (IFC) & SOP Design",
+    description: "Huge opportunity for growing businesses. Medium enterprises often lack structured systems and need professional SOP frameworks.",
+    keyServices: [
+      "Designing SOPs",
+      "Risk control matrices",
+      "Process audits",
+      "Control documentation",
+      "Compliance frameworks"
+    ],
+    revenueRange: "₹3 - ₹20 lakhs per engagement",
+    icon: "📐",
+    category: "emerging"
+  },
+  {
+    id: 37,
+    title: "Crypto / Virtual Digital Assets Tax Advisory",
+    description: "Emerging but high-fee niche. Very few specialists means premium pricing for VDA taxation and compliance services.",
+    keyServices: [
+      "VDA taxation advisory",
+      "Transaction structuring",
+      "Compliance & disclosures",
+      "Portfolio tracking systems",
+      "Regulatory updates & reporting"
+    ],
+    revenueRange: "Premium pricing niche",
+    icon: "🪙",
+    category: "emerging"
+  },
+  {
+    id: 38,
+    title: "Payroll & HR Compliance Specialization",
+    description: "Recurring & sticky revenue stream. SMEs hate payroll complexity, creating a reliable demand for specialized CA services.",
+    keyServices: [
+      "Payroll processing",
+      "PF / ESI / PT compliance",
+      "Salary structuring",
+      "Labour law advisory",
+      "HR compliance audits"
+    ],
+    revenueRange: "₹10,000 - ₹1,00,000+ per month",
+    icon: "👥",
+    category: "emerging"
+  },
+  {
+    id: 39,
+    title: "Banking & Finance Liaison Advisory",
+    description: "Very practical niche. Businesses struggle with bankers everywhere, making this a consistently in-demand service.",
+    keyServices: [
+      "CMA data preparation",
+      "Loan restructuring advisory",
+      "Credit rating support",
+      "Banking negotiations",
+      "Working capital management"
+    ],
+    revenueRange: "₹25,000 - ₹5 lakhs per engagement",
+    icon: "🏦",
+    category: "emerging"
   }
 ];
 
