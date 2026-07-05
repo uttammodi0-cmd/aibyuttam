@@ -26,8 +26,8 @@ const Navbar = () => {
               <span className="text-primary-foreground font-serif font-bold text-lg">AI</span>
             </div>
             <div className="hidden sm:block">
-              <span className="font-serif font-semibold text-foreground text-lg">AI Advise</span>
-              <span className="block text-xs text-muted-foreground -mt-1">from CA. Uttam Modi</span>
+              <span className="font-serif font-semibold text-foreground text-lg">AI Learning Cycle</span>
+              <span className="block text-xs text-muted-foreground -mt-1">with CA. Uttam Modi</span>
             </div>
           </Link>
 

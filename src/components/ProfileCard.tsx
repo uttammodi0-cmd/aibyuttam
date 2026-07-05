@@ -1,5 +1,6 @@
 import { Mail, Phone, Award, Briefcase, Facebook, Instagram, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
+import profilePhoto from "@/assets/uttam-modi.jpg.asset.json";
 
 const ProfileCard = () => {
   return (
@@ -10,8 +11,12 @@ const ProfileCard = () => {
       className="bg-card rounded-2xl shadow-xl overflow-hidden card-gradient border border-border"
     >
       <div className="hero-gradient p-6 text-center">
-        <div className="w-24 h-24 mx-auto rounded-full bg-secondary flex items-center justify-center mb-4 gold-glow">
-          <span className="text-secondary-foreground font-serif text-3xl font-bold">UM</span>
+        <div className="w-28 h-28 mx-auto rounded-full overflow-hidden mb-4 gold-glow border-4 border-secondary bg-secondary">
+          <img
+            src={profilePhoto.url}
+            alt="CA. Uttam Modi"
+            className="w-full h-full object-cover object-top"
+          />
         </div>
         <h2 className="font-serif text-2xl font-bold text-primary-foreground">CA. Uttam Modi</h2>
         <p className="text-primary-foreground/90 text-sm mt-1">AI Advisor, FCA, B.Com, C-FAFD, CCA</p>
