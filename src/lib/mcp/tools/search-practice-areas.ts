@@ -1,6 +1,6 @@
 import { defineTool } from "@lovable.dev/mcp-js";
 import { z } from "zod";
-import { practiceAreas } from "@/data/practiceAreas";
+import { practiceAreas } from "../../data/practiceAreas";
 
 export default defineTool({
   name: "search_practice_areas",

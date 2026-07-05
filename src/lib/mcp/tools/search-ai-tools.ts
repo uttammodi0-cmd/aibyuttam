@@ -1,6 +1,6 @@
 import { defineTool } from "@lovable.dev/mcp-js";
 import { z } from "zod";
-import { aiTools, aiToolCategories } from "@/data/aiTools";
+import { aiTools, aiToolCategories } from "../../data/aiTools";
 
 export default defineTool({
   name: "search_ai_tools",
