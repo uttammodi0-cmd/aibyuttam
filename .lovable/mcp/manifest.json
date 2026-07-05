@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "sdk_version": "0.20.0",
+  "path": "/functions/v1/mcp",
+  "auth": {
+    "type": "none"
+  },
+  "mcp": {
+    "server": {
+      "name": "ai-learning-cycle-mcp",
+      "version": "0.1.0",
+      "title": "AI Learning Cycle with CA. Uttam Modi"
+    },
+    "tools": [
+      {
+        "name": "search_ai_tools",
+        "title": "Search AI tools for CAs",
+        "description": "Search the curated directory of AI tools for Chartered Accountants by keyword and/or category. Returns matching tools with description, category, use cases, and link when available.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "query": {
+              "default": "",
+              "description": "Free-text search across tool name, description, and category. Empty string returns all.",
+              "type": "string"
+            },
+            "category": {
+              "description": "Optional exact category name. One of: General AI Assistants & LLM Platforms | AI Writing, Content & Documentation | Presentation & Design Tools | Data Visualization & Business Intelligence | Core Accounting & Bookkeeping | Audit & Compliance | Financial Analysis & Forecasting | Tax Compliance & GST Management | Fraud Detection & Risk Management | Business Valuation | Invoice & Accounts Payable Automation | Legal Research & Compliance (India) | Workflow Automation & Integration | Expense Management & Reporting | Document Processing & Contract Analysis | Email & Communication | Time Tracking & Billing | Client Relationship Management | Knowledge Management | Advanced Analytics & Intelligence | Research & Analysis Tools | Scheduling & Calendar Optimization | Specialized & Emerging Tools",
+              "type": "string"
+            },
+            "limit": {
+              "default": 25,
+              "description": "Max results to return.",
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          }
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "list_ai_tool_categories",
+        "title": "List AI tool categories",
+        "description": "List all AI tool categories in the directory along with the number of tools in each.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "search_practice_areas",
+        "title": "Search CA practice areas",
+        "description": "Search CA practice areas (traditional, emerging, and AI-era) by keyword and optional category. Returns title, description, key services, and revenue range.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "query": {
+              "default": "",
+              "description": "Free-text search across title, description, and services.",
+              "type": "string"
+            },
+            "category": {
+              "description": "Filter by practice area category.",
+              "type": "string",
+              "enum": [
+                "traditional",
+                "emerging",
+                "ai-era"
+              ]
+            },
+            "limit": {
+              "default": 20,
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          }
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "about_ca_uttam_modi",
+        "title": "About CA Uttam Modi",
+        "description": "Returns background information about CA Uttam Modi and the AI Learning Cycle site, including site sections and social links.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}
