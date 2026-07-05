@@ -1,5 +1,5 @@
 import { defineTool } from "@lovable.dev/mcp-js";
-import { aiTools, aiToolCategories } from "../../data/aiTools.ts";
+import { aiTools, aiToolCategories } from "../../../data/aiTools";
 
 export default defineTool({
   name: "list_ai_tool_categories",
