@@ -13,8 +13,8 @@ const Footer = () => {
                 <span className="text-secondary-foreground font-serif font-bold text-lg">AI</span>
               </div>
               <div>
-                <span className="font-serif font-semibold text-lg">AI Advise</span>
-                <span className="block text-xs text-primary-foreground/70 -mt-1">from CA. Uttam Modi</span>
+                <span className="font-serif font-semibold text-lg">AI Learning Cycle</span>
+                <span className="block text-xs text-primary-foreground/70 -mt-1">with CA. Uttam Modi</span>
               </div>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed">
@@ -56,7 +56,7 @@ const Footer = () => {
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center">
           <p className="text-primary-foreground/60 text-sm">
-            © {new Date().getFullYear()} AI Advise from CA. Uttam Modi. All rights reserved.
+            © 2026 AI Learning Cycle with CA. Uttam Modi. All rights reserved.
           </p>
         </div>
       </div>
