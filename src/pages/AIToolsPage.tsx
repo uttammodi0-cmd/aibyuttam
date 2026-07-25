@@ -61,7 +61,7 @@ const AIToolsPage = () => {
             className="text-center max-w-3xl mx-auto"
           >
             <h1 className="font-serif text-4xl md:text-5xl font-bold text-primary-foreground mb-4">
-              AI Tools for <span className="text-gradient">Chartered Accountants</span>
+              AI Tools For <span className="text-gradient">Professionals</span>
             </h1>
             <p className="text-primary-foreground/80 text-lg mb-8">
               Discover 170+ AI-powered tools curated specifically for CA practices – from 
