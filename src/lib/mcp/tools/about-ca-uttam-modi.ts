@@ -14,10 +14,22 @@ export default defineTool({
       description:
         "AI advisor for Chartered Accountants. Curated AI tools directory, responsible AI guidance, emerging practice areas, and AI risk education for the CA profession.",
       sections: [
-        { path: "/ai-tools", label: "AI Tools Directory (170+)" },
+        { path: "/about", label: "About CA. Uttam Modi" },
+        { path: "/ai-tools", label: "AI Tools For Professionals (170+)" },
         { path: "/responsible-ai", label: "Responsible AI" },
         { path: "/new-practice-areas", label: "New Practice Areas" },
         { path: "/ai-risks", label: "AI Risks & Importance" },
+        { path: "/download-tools", label: "Download Tool" },
+        { path: "/in-news", label: "In News" },
+        { path: "/gallery", label: "Gallery" },
+      ],
+      address: "F7, 1st Floor, Krishna Mall, Tonk Road, Jaipur (Raj)-302015",
+      whatsappChannel: "https://whatsapp.com/channel/0029Vb8BwNf6RGJFRko2qg08",
+      roles: [
+        "Co-Opted Member, AI Committee of CIRC of ICAI (2026-27)",
+        "Founder, CA Circle India",
+        "Treasurer, Federation of Indian Economic Affairs (FIEA)",
+        "AURA Faculty, BOS-ICAI",
       ],
       social: {
         facebook: "https://www.facebook.com/share/1DEsjv9yuL/",

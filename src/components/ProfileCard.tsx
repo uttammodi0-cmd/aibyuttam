@@ -1,4 +1,4 @@
-import { Mail, Phone, Award, Briefcase, Facebook, Instagram, Linkedin } from "lucide-react";
+import { Mail, Phone, Award, Briefcase, Facebook, Instagram, Linkedin, MapPin, MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
 import profilePhoto from "@/assets/uttam-modi.jpg.asset.json";
 
@@ -19,7 +19,7 @@ const ProfileCard = () => {
           />
         </div>
         <h2 className="font-serif text-2xl font-bold text-primary-foreground">CA. Uttam Modi</h2>
-        <p className="text-primary-foreground/90 text-sm mt-1">AI Advisor, FCA, B.Com, C-FAFD, CCA</p>
+        <p className="text-primary-foreground/90 text-sm mt-1">FCA, LL.B, B.Com, C-FAFD, CCA</p>
       </div>
       
       <div className="p-6 space-y-4">
@@ -29,7 +29,7 @@ const ProfileCard = () => {
           </div>
           <div>
             <p className="text-xs text-muted-foreground">Qualifications</p>
-            <p className="font-medium text-sm">FCA, B.Com, C-FAFD, CCA</p>
+            <p className="font-medium text-sm">FCA, LL.B, B.Com, C-FAFD, CCA</p>
           </div>
         </div>
 
@@ -39,7 +39,17 @@ const ProfileCard = () => {
           </div>
           <div>
             <p className="text-xs text-muted-foreground">Specialization</p>
-            <p className="font-medium text-sm">AI Advisory for CAs</p>
+            <p className="font-medium text-sm">AI Tools &amp; Advisory for Professionals</p>
+          </div>
+        </div>
+
+        <div className="flex items-start gap-3 text-foreground">
+          <div className="w-10 h-10 rounded-lg bg-muted flex items-center justify-center flex-shrink-0">
+            <MapPin className="w-5 h-5 text-primary" />
+          </div>
+          <div>
+            <p className="text-xs text-muted-foreground">Meeting Address</p>
+            <p className="font-medium text-sm">F7, 1st Floor, Krishna Mall, Tonk Road, Jaipur (Raj)-302015</p>
           </div>
         </div>
 
@@ -62,6 +72,18 @@ const ProfileCard = () => {
               <Mail className="w-5 h-5 text-primary" />
             </div>
             <span className="text-sm font-medium">umco.info@gmail.com</span>
+          </a>
+
+          <a
+            href="https://whatsapp.com/channel/0029Vb8BwNf6RGJFRko2qg08"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 text-foreground hover:text-primary transition-colors group"
+          >
+            <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+              <MessageCircle className="w-5 h-5 text-primary" />
+            </div>
+            <span className="text-sm font-medium">AI Learning Cycle Channel</span>
           </a>
         </div>
 
