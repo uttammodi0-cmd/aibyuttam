@@ -5,7 +5,7 @@ import Layout from "@/components/Layout";
 const planned = [
   { icon: Presentation, title: "Sessions & Seminars", desc: "Photographs from AI sessions at ICAI branches, study circles and corporates." },
   { icon: Users, title: "Events & Felicitations", desc: "Moments from professional forums, conferences and award functions." },
-  { icon: Camera, title: "Workshops", desc: "Hands-on AI workshops with students and finance professionals." },
+  { icon: Camera, title: "With Leaders", desc: "Moments with industry leaders, dignitaries and senior professionals." },
 ];
 
 const GalleryPage = () => {

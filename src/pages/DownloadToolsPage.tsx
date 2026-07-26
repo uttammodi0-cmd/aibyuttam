@@ -3,7 +3,7 @@ import { Download, FileSpreadsheet, FileText, Bot, Clock, FileEdit, ExternalLink
 import Layout from "@/components/Layout";
 import { Button } from "@/components/ui/button";
 
-const availableTools = [
+const aiPoweredTools = [
   {
     icon: FileEdit,
     title: "Offline PDF Editor",
@@ -13,10 +13,11 @@ const availableTools = [
 ];
 
 const upcoming = [
-  { icon: FileSpreadsheet, title: "AI Powered Tools", desc: "Intelligent utilities and automation templates for audit and compliance work." },
+  { icon: FileSpreadsheet, title: "Audit & Compliance Utilities", desc: "Intelligent utilities and automation templates for audit and compliance work." },
   { icon: FileText, title: "Checklists & Formats", desc: "Ready-to-use formats, checklists and handbooks for professional practice." },
   { icon: Bot, title: "Prompt Libraries", desc: "Curated prompt packs for CAs — drafting, review, research and reporting." },
 ];
+
 
 const DownloadToolsPage = () => {
   return (
@@ -39,9 +40,10 @@ const DownloadToolsPage = () => {
 
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
-          <h2 className="font-serif text-2xl font-bold text-foreground mb-6">Available Now</h2>
+          <h2 className="font-serif text-2xl font-bold text-foreground mb-2">AI Powered Tools</h2>
+          <p className="text-muted-foreground text-sm mb-6">Available now for download</p>
           <div className="grid md:grid-cols-3 gap-6 mb-16">
-            {availableTools.map((tool, i) => (
+            {aiPoweredTools.map((tool, i) => (
               <motion.div
                 key={tool.title}
                 initial={{ opacity: 0, y: 20 }}

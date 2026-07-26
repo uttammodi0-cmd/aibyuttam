@@ -15,6 +15,8 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoAsset from "@/assets/website-logo.png.asset.json";
+
 import { motion, AnimatePresence } from "framer-motion";
 import {
   DropdownMenu,
@@ -54,9 +56,12 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center gold-glow transition-transform group-hover:scale-105">
-              <span className="text-primary-foreground font-serif font-bold text-lg">UM</span>
-            </div>
+            <img
+              src={logoAsset.url}
+              alt="CA. Uttam Modi — AI Learning Cycle logo"
+              className="w-11 h-11 rounded-full object-cover transition-transform group-hover:scale-105"
+            />
+
             <div className="hidden sm:block">
               <span className="font-serif font-semibold text-foreground text-lg">CA. Uttam Modi</span>
               <span className="block text-xs text-muted-foreground -mt-1">AI Learning Cycle</span>
