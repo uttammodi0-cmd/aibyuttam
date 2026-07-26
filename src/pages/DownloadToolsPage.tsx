@@ -40,9 +40,10 @@ const DownloadToolsPage = () => {
 
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
-          <h2 className="font-serif text-2xl font-bold text-foreground mb-6">Available Now</h2>
+          <h2 className="font-serif text-2xl font-bold text-foreground mb-2">AI Powered Tools</h2>
+          <p className="text-muted-foreground text-sm mb-6">Available now for download</p>
           <div className="grid md:grid-cols-3 gap-6 mb-16">
-            {availableTools.map((tool, i) => (
+            {aiPoweredTools.map((tool, i) => (
               <motion.div
                 key={tool.title}
                 initial={{ opacity: 0, y: 20 }}
