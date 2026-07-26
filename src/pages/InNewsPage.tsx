@@ -68,25 +68,25 @@ const InNewsPage = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: (index % 6) * 0.05 }}
                 onClick={() => setActiveIndex(index)}
-                className="mb-6 block w-full break-inside-avoid text-left group rounded-xl overflow-hidden border border-border bg-card hover:border-primary/50 hover:shadow-xl transition-all duration-300"
+                className="mb-4 block w-full break-inside-avoid text-left group rounded-lg overflow-hidden border border-border bg-card hover:border-primary/50 hover:shadow-lg transition-all duration-300"
               >
                 <div className="relative overflow-hidden bg-muted">
                   <img
                     src={item.url}
                     alt={item.title}
                     loading="lazy"
-                    className="w-full h-auto transition-transform duration-500 group-hover:scale-[1.03]"
+                    className="w-full h-auto max-h-56 object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                   <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors" />
                 </div>
-                <div className="p-4">
-                  <p className="text-xs text-secondary-foreground/70 uppercase tracking-wide mb-1">
+                <div className="p-3">
+                  <p className="text-[10px] text-muted-foreground uppercase tracking-wide mb-1">
                     {item.category}
                   </p>
-                  <h3 className="font-serif text-base font-semibold text-foreground group-hover:text-primary transition-colors">
+                  <h3 className="font-serif text-sm font-semibold text-foreground group-hover:text-primary transition-colors line-clamp-2">
                     {item.title}
                   </h3>
-                  <p className="flex items-center gap-1 text-xs text-muted-foreground mt-2">
+                  <p className="flex items-center gap-1 text-[10px] text-muted-foreground mt-1.5">
                     <MapPin className="w-3 h-3" /> {item.place}
                   </p>
                 </div>
