@@ -58,7 +58,7 @@ const InNewsPage = () => {
             ))}
           </div>
 
-          <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 [column-fill:_balance]">
+          <div className="columns-2 sm:columns-3 lg:columns-4 xl:columns-5 gap-4 [column-fill:_balance]">
             {filtered.map((item, index) => (
               <motion.button
                 key={item.id}
