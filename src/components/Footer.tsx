@@ -1,5 +1,7 @@
 import { Mail, Phone, MapPin, MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
+import logoAsset from "@/assets/website-logo.png.asset.json";
+
 
 const Footer = () => {
   return (
@@ -9,9 +11,12 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center">
-                <span className="text-secondary-foreground font-serif font-bold text-lg">UM</span>
-              </div>
+              <img
+                src={logoAsset.url}
+                alt="CA. Uttam Modi — AI Learning Cycle logo"
+                className="w-12 h-12 rounded-full object-cover bg-background"
+              />
+
               <div>
                 <span className="font-serif font-semibold text-lg">CA. Uttam Modi</span>
                 <span className="block text-xs text-primary-foreground/70 -mt-1">AI Learning Cycle</span>
