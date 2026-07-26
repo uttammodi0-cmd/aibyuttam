@@ -929,7 +929,7 @@ var about_ca_uttam_modi_default = defineTool4({
         "Co-Opted Member, AI Committee of CIRC of ICAI (2026-27)",
         "Founder, CA Circle India",
         "Treasurer, Federation of Indian Economic Affairs (FIEA)",
-        "AURA Faculty, BOS-ICAI"
+        "ICAI Visiting Faculty"
       ],
       social: {
         facebook: "https://www.facebook.com/share/1DEsjv9yuL/",

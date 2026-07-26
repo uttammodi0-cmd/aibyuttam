@@ -15,7 +15,7 @@ const positions = [
   { icon: Award, title: "Co-Opted Member — AI Committee, CIRC of ICAI (2026-27)", desc: "Contributing to the regional council's AI agenda for the profession." },
   { icon: Users, title: "Founder — CA Circle India", desc: "A knowledge community for Chartered Accountants and finance professionals." },
   { icon: Award, title: "Treasurer — Federation of Indian Economic Affairs (FIEA)", desc: "Serving on the national platform for economic and professional affairs." },
-  { icon: GraduationCap, title: "AURA Faculty — BOS, ICAI", desc: "Empanelled faculty for ICAI AURA programmes." },
+  { icon: GraduationCap, title: "ICAI Visiting Faculty", desc: "Visiting faculty for ICAI programmes and training sessions." },
   { icon: Sparkles, title: "Designated Partner — Chartered Accountant Firm", desc: "Leading practice with a focus on technology-enabled professional services." },
   { icon: Mic, title: "Public Speaker & AI Evangelist", desc: "150+ sessions on AI, automation and professional skills." },
 ];

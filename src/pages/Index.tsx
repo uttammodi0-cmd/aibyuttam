@@ -62,7 +62,7 @@ const roles = [
   "Co-Opted Member — AI Committee, CIRC of ICAI (2026-27)",
   "Founder — CA Circle India",
   "Treasurer — Federation of Indian Economic Affairs (FIEA)",
-  "AURA Faculty — BOS, ICAI",
+  "ICAI Visiting Faculty",
 ];
 
 const benefits = [
