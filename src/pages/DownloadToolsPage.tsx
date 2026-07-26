@@ -39,6 +39,33 @@ const DownloadToolsPage = () => {
 
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4">
+          <h2 className="font-serif text-2xl font-bold text-foreground mb-6">Available Now</h2>
+          <div className="grid md:grid-cols-3 gap-6 mb-16">
+            {availableTools.map((tool, i) => (
+              <motion.div
+                key={tool.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1, duration: 0.5 }}
+                className="p-6 rounded-xl bg-card border border-secondary/40 card-gradient flex flex-col"
+              >
+                <div className="w-12 h-12 rounded-lg bg-secondary/20 flex items-center justify-center mb-4">
+                  <tool.icon className="w-6 h-6 text-primary" />
+                </div>
+                <h3 className="font-serif text-xl font-semibold text-foreground mb-2">{tool.title}</h3>
+                <p className="text-muted-foreground text-sm flex-1">{tool.desc}</p>
+                <Button asChild className="mt-5 w-full">
+                  <a href={tool.href} target="_blank" rel="noopener noreferrer">
+                    <Download className="w-4 h-4" /> Download
+                    <ExternalLink className="w-3 h-3 opacity-70" />
+                  </a>
+                </Button>
+              </motion.div>
+            ))}
+          </div>
+
+          <h2 className="font-serif text-2xl font-bold text-foreground mb-6">Coming Soon</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {upcoming.map((item, i) => (
               <motion.div
