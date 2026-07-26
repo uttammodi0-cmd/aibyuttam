@@ -76,7 +76,7 @@ const Navbar = () => {
                     className={`flex items-center gap-2 transition-all ${
                       isActive
                         ? "bg-primary text-primary-foreground"
-                        : "text-foreground hover:bg-muted"
+                        : "text-foreground hover:bg-muted hover:text-primary"
                     }`}
                   >
                     <Icon className="w-4 h-4" />
@@ -94,7 +94,7 @@ const Navbar = () => {
                   className={`flex items-center gap-2 ${
                     isLearnActive
                       ? "bg-primary text-primary-foreground"
-                      : "text-foreground hover:bg-muted"
+                      : "text-foreground hover:bg-muted hover:text-primary"
                   }`}
                 >
                   <Lightbulb className="w-4 h-4" />
@@ -125,7 +125,7 @@ const Navbar = () => {
                     className={`flex items-center gap-2 transition-all ${
                       isActive
                         ? "bg-primary text-primary-foreground"
-                        : "text-foreground hover:bg-muted"
+                        : "text-foreground hover:bg-muted hover:text-primary"
                     }`}
                   >
                     <Icon className="w-4 h-4" />
@@ -168,7 +168,7 @@ const Navbar = () => {
                       className={`w-full justify-start gap-3 ${
                         isActive
                           ? "bg-primary text-primary-foreground"
-                          : "text-foreground hover:bg-muted"
+                          : "text-foreground hover:bg-muted hover:text-primary"
                       }`}
                     >
                       <Icon className="w-5 h-5" />
