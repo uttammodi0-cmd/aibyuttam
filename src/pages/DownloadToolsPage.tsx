@@ -3,7 +3,7 @@ import { Download, FileSpreadsheet, FileText, Bot, Clock, FileEdit, ExternalLink
 import Layout from "@/components/Layout";
 import { Button } from "@/components/ui/button";
 
-const availableTools = [
+const aiPoweredTools = [
   {
     icon: FileEdit,
     title: "Offline PDF Editor",
@@ -13,10 +13,11 @@ const availableTools = [
 ];
 
 const upcoming = [
-  { icon: FileSpreadsheet, title: "AI Powered Tools", desc: "Intelligent utilities and automation templates for audit and compliance work." },
+  { icon: FileSpreadsheet, title: "Audit & Compliance Utilities", desc: "Intelligent utilities and automation templates for audit and compliance work." },
   { icon: FileText, title: "Checklists & Formats", desc: "Ready-to-use formats, checklists and handbooks for professional practice." },
   { icon: Bot, title: "Prompt Libraries", desc: "Curated prompt packs for CAs — drafting, review, research and reporting." },
 ];
+
 
 const DownloadToolsPage = () => {
   return (
