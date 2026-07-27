@@ -1,0 +1,181 @@
+import s1 from "@/assets/sessions/session-01.jpg.asset.json";
+import s2 from "@/assets/sessions/session-02.jpg.asset.json";
+import s3 from "@/assets/sessions/session-03.jpg.asset.json";
+import s4 from "@/assets/sessions/session-04.jpg.asset.json";
+import s5 from "@/assets/sessions/session-05.jpg.asset.json";
+import s6 from "@/assets/sessions/session-06.jpg.asset.json";
+import s7 from "@/assets/sessions/session-07.jpg.asset.json";
+import s8 from "@/assets/sessions/session-08.jpg.asset.json";
+import s9 from "@/assets/sessions/session-09.jpg.asset.json";
+import s10 from "@/assets/sessions/session-10.jpg.asset.json";
+import s11 from "@/assets/sessions/session-11.jpg.asset.json";
+import s12 from "@/assets/sessions/session-12.jpg.asset.json";
+import s13 from "@/assets/sessions/session-13.jpg.asset.json";
+import s14 from "@/assets/sessions/session-14.jpg.asset.json";
+import s15 from "@/assets/sessions/session-15.jpg.asset.json";
+import s16 from "@/assets/sessions/session-16.jpg.asset.json";
+import s17 from "@/assets/sessions/session-17.jpg.asset.json";
+import s18 from "@/assets/sessions/session-18.jpg.asset.json";
+import s19 from "@/assets/sessions/session-19.jpg.asset.json";
+import s20 from "@/assets/sessions/session-20.jpg.asset.json";
+import s21 from "@/assets/sessions/session-21.jpg.asset.json";
+import s22 from "@/assets/sessions/session-22.jpg.asset.json";
+import s23 from "@/assets/sessions/session-23.jpg.asset.json";
+import s24 from "@/assets/sessions/session-24.jpg.asset.json";
+import s25 from "@/assets/sessions/session-25.jpg.asset.json";
+import s26 from "@/assets/sessions/session-26.jpg.asset.json";
+import s27 from "@/assets/sessions/session-27.jpg.asset.json";
+import s28 from "@/assets/sessions/session-28.jpg.asset.json";
+import s29 from "@/assets/sessions/session-29.jpg.asset.json";
+import s30 from "@/assets/sessions/session-30.jpg.asset.json";
+import s31 from "@/assets/sessions/session-31.jpg.asset.json";
+import s32 from "@/assets/sessions/session-32.jpg.asset.json";
+import s33 from "@/assets/sessions/session-33.jpg.asset.json";
+import s34 from "@/assets/sessions/session-34.jpg.asset.json";
+import s35 from "@/assets/sessions/session-35.jpg.asset.json";
+import s36 from "@/assets/sessions/session-36.jpg.asset.json";
+import s37 from "@/assets/sessions/session-37.jpg.asset.json";
+import s38 from "@/assets/sessions/session-38.jpg.asset.json";
+import s39 from "@/assets/sessions/session-39.jpg.asset.json";
+import s40 from "@/assets/sessions/session-40.jpg.asset.json";
+import s41 from "@/assets/sessions/session-41.jpg.asset.json";
+import s42 from "@/assets/sessions/session-42.jpg.asset.json";
+import s43 from "@/assets/sessions/session-43.jpg.asset.json";
+import s44 from "@/assets/sessions/session-44.jpg.asset.json";
+import s45 from "@/assets/sessions/session-45.jpg.asset.json";
+import s46 from "@/assets/sessions/session-46.jpg.asset.json";
+import s47 from "@/assets/sessions/session-47.jpg.asset.json";
+import s48 from "@/assets/sessions/session-48.jpg.asset.json";
+import s49 from "@/assets/sessions/session-49.jpg.asset.json";
+import s50 from "@/assets/sessions/session-50.jpg.asset.json";
+import s51 from "@/assets/sessions/session-51.jpg.asset.json";
+import s52 from "@/assets/sessions/session-52.jpg.asset.json";
+import s53 from "@/assets/sessions/session-53.jpg.asset.json";
+import s54 from "@/assets/sessions/session-54.jpg.asset.json";
+import s55 from "@/assets/sessions/session-55.jpg.asset.json";
+import s56 from "@/assets/sessions/session-56.jpg.asset.json";
+import s57 from "@/assets/sessions/session-57.jpg.asset.json";
+import s58 from "@/assets/sessions/session-58.jpg.asset.json";
+import s59 from "@/assets/sessions/session-59.jpg.asset.json";
+import s60 from "@/assets/sessions/session-60.jpg.asset.json";
+import s61 from "@/assets/sessions/session-61.jpg.asset.json";
+import s62 from "@/assets/sessions/session-62.jpg.asset.json";
+import s63 from "@/assets/sessions/session-63.jpg.asset.json";
+import s64 from "@/assets/sessions/session-64.jpg.asset.json";
+import s65 from "@/assets/sessions/session-65.jpg.asset.json";
+import s66 from "@/assets/sessions/session-66.jpg.asset.json";
+import s67 from "@/assets/sessions/session-67.jpg.asset.json";
+import s68 from "@/assets/sessions/session-68.jpg.asset.json";
+import s69 from "@/assets/sessions/session-69.jpg.asset.json";
+import s70 from "@/assets/sessions/session-70.jpg.asset.json";
+import s71 from "@/assets/sessions/session-71.jpg.asset.json";
+import s72 from "@/assets/sessions/session-72.jpg.asset.json";
+import s73 from "@/assets/sessions/session-73.jpg.asset.json";
+import s74 from "@/assets/sessions/session-74.jpg.asset.json";
+import s75 from "@/assets/sessions/session-75.jpg.asset.json";
+import s76 from "@/assets/sessions/session-76.jpg.asset.json";
+import s77 from "@/assets/sessions/session-77.jpg.asset.json";
+import s78 from "@/assets/sessions/session-78.jpg.asset.json";
+import s79 from "@/assets/sessions/session-79.jpg.asset.json";
+import s80 from "@/assets/sessions/session-80.jpg.asset.json";
+import s81 from "@/assets/sessions/session-81.jpg.asset.json";
+import s82 from "@/assets/sessions/session-82.jpg.asset.json";
+import s83 from "@/assets/sessions/session-83.jpg.asset.json";
+import s84 from "@/assets/sessions/session-84.jpg.asset.json";
+import s85 from "@/assets/sessions/session-85.jpg.asset.json";
+import s86 from "@/assets/sessions/session-86.jpg.asset.json";
+import s87 from "@/assets/sessions/session-87.jpg.asset.json";
+
+export interface SessionPhoto {
+  url: string;
+}
+
+export const sessionPhotos: SessionPhoto[] = [
+  { url: s1.url },
+  { url: s2.url },
+  { url: s3.url },
+  { url: s4.url },
+  { url: s5.url },
+  { url: s6.url },
+  { url: s7.url },
+  { url: s8.url },
+  { url: s9.url },
+  { url: s10.url },
+  { url: s11.url },
+  { url: s12.url },
+  { url: s13.url },
+  { url: s14.url },
+  { url: s15.url },
+  { url: s16.url },
+  { url: s17.url },
+  { url: s18.url },
+  { url: s19.url },
+  { url: s20.url },
+  { url: s21.url },
+  { url: s22.url },
+  { url: s23.url },
+  { url: s24.url },
+  { url: s25.url },
+  { url: s26.url },
+  { url: s27.url },
+  { url: s28.url },
+  { url: s29.url },
+  { url: s30.url },
+  { url: s31.url },
+  { url: s32.url },
+  { url: s33.url },
+  { url: s34.url },
+  { url: s35.url },
+  { url: s36.url },
+  { url: s37.url },
+  { url: s38.url },
+  { url: s39.url },
+  { url: s40.url },
+  { url: s41.url },
+  { url: s42.url },
+  { url: s43.url },
+  { url: s44.url },
+  { url: s45.url },
+  { url: s46.url },
+  { url: s47.url },
+  { url: s48.url },
+  { url: s49.url },
+  { url: s50.url },
+  { url: s51.url },
+  { url: s52.url },
+  { url: s53.url },
+  { url: s54.url },
+  { url: s55.url },
+  { url: s56.url },
+  { url: s57.url },
+  { url: s58.url },
+  { url: s59.url },
+  { url: s60.url },
+  { url: s61.url },
+  { url: s62.url },
+  { url: s63.url },
+  { url: s64.url },
+  { url: s65.url },
+  { url: s66.url },
+  { url: s67.url },
+  { url: s68.url },
+  { url: s69.url },
+  { url: s70.url },
+  { url: s71.url },
+  { url: s72.url },
+  { url: s73.url },
+  { url: s74.url },
+  { url: s75.url },
+  { url: s76.url },
+  { url: s77.url },
+  { url: s78.url },
+  { url: s79.url },
+  { url: s80.url },
+  { url: s81.url },
+  { url: s82.url },
+  { url: s83.url },
+  { url: s84.url },
+  { url: s85.url },
+  { url: s86.url },
+  { url: s87.url },
+];
