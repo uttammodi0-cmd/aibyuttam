@@ -3,14 +3,16 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Images, Camera, Presentation, Users, X } from "lucide-react";
 import Layout from "@/components/Layout";
 import { leaderPhotos } from "@/data/leaderPhotos";
+import { sessionPhotos } from "@/data/sessionPhotos";
 
 const planned = [
-  { icon: Presentation, title: "Sessions & Seminars", desc: "Photographs from AI sessions at ICAI branches, study circles and corporates." },
   { icon: Users, title: "Events & Felicitations", desc: "Moments from professional forums, conferences and award functions." },
 ];
 
+type Active = { url: string; title: string } | null;
+
 const GalleryPage = () => {
-  const [active, setActive] = useState<number | null>(null);
+  const [active, setActive] = useState<Active>(null);
 
   return (
     <Layout>
@@ -44,7 +46,7 @@ const GalleryPage = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: (i % 5) * 0.05, duration: 0.4 }}
-                onClick={() => setActive(i)}
+                onClick={() => setActive(photo)}
                 className="group relative rounded-xl overflow-hidden bg-card border border-border text-left focus:outline-none focus:ring-2 focus:ring-secondary"
               >
                 <img
@@ -56,6 +58,35 @@ const GalleryPage = () => {
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-primary/90 to-transparent p-3 opacity-0 group-hover:opacity-100 transition-opacity">
                   <p className="text-primary-foreground text-xs font-medium leading-snug">{photo.title}</p>
                 </div>
+              </motion.button>
+            ))}
+          </div>
+
+          <div className="flex items-center gap-3 mb-8 mt-16">
+            <Presentation className="w-6 h-6 text-primary" />
+            <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground">Sessions &amp; Seminars</h2>
+          </div>
+          <p className="text-muted-foreground text-sm mb-6 -mt-4">
+            Photographs from AI sessions at ICAI branches, study circles and corporates.
+          </p>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-3">
+            {sessionPhotos.map((photo, i) => (
+              <motion.button
+                key={photo.url}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: (i % 6) * 0.04, duration: 0.35 }}
+                onClick={() => setActive({ url: photo.url, title: `Session & Seminar ${i + 1}` })}
+                className="group relative rounded-lg overflow-hidden bg-card border border-border focus:outline-none focus:ring-2 focus:ring-secondary"
+              >
+                <img
+                  src={photo.url}
+                  alt={`AI session and seminar by CA. Uttam Modi ${i + 1}`}
+                  loading="lazy"
+                  className="w-full h-32 md:h-36 object-cover transition-transform duration-500 group-hover:scale-105"
+                />
               </motion.button>
             ))}
           </div>
@@ -75,7 +106,7 @@ const GalleryPage = () => {
       </section>
 
       <AnimatePresence>
-        {active !== null && (
+        {active && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -98,11 +129,11 @@ const GalleryPage = () => {
               onClick={(e) => e.stopPropagation()}
             >
               <img
-                src={leaderPhotos[active].url}
-                alt={leaderPhotos[active].title}
+                src={active.url}
+                alt={active.title}
                 className="w-full max-h-[80vh] object-contain rounded-lg"
               />
-              <p className="text-background text-center mt-4 font-medium">{leaderPhotos[active].title}</p>
+              <p className="text-background text-center mt-4 font-medium">{active.title}</p>
             </motion.div>
           </motion.div>
         )}
