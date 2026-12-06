@@ -61,6 +61,14 @@ export default {
           dark: "hsl(var(--navy-dark))",
         },
         cream: "hsl(var(--cream))",
+        ethics: {
+          blue: "hsl(var(--ethics-blue))",
+          violet: "hsl(var(--ethics-violet))",
+          rose: "hsl(var(--ethics-rose))",
+          amber: "hsl(var(--ethics-amber))",
+          teal: "hsl(var(--ethics-teal))",
+          green: "hsl(var(--ethics-green))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",

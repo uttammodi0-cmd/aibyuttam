@@ -38,6 +38,14 @@
 
     --radius: 0.75rem;
 
+    /* Code of Ethics category accents */
+    --ethics-blue: 216 78% 42%;
+    --ethics-violet: 262 58% 46%;
+    --ethics-rose: 338 68% 43%;
+    --ethics-amber: 32 86% 35%;
+    --ethics-teal: 174 76% 28%;
+    --ethics-green: 142 58% 30%;
+
     /* Custom colors */
     --gold: 45 93% 47%;
     --gold-light: 45 93% 58%;
@@ -97,6 +105,13 @@
     --input: 217 32% 18%;
     --ring: 45 93% 47%;
 
+    --ethics-blue: 216 85% 72%;
+    --ethics-violet: 262 75% 76%;
+    --ethics-rose: 338 80% 74%;
+    --ethics-amber: 32 90% 68%;
+    --ethics-teal: 174 65% 62%;
+    --ethics-green: 142 60% 65%;
+
     --sidebar-background: 240 6% 10%;
     --sidebar-foreground: 240 5% 96%;
     --sidebar-primary: 224 76% 48%;
@@ -137,6 +152,31 @@
 }
 
 @layer components {
+  .ethics-hero {
+    background: radial-gradient(ellipse at 90% 80%, hsl(var(--navy-light) / 0.8), transparent 60%), linear-gradient(120deg, hsl(var(--navy-dark)), hsl(var(--navy)));
+  }
+  .ethics-workspace {
+    background: radial-gradient(ellipse at 0% 0%, hsl(var(--ethics-violet) / 0.06), transparent 40%), radial-gradient(ellipse at 100% 30%, hsl(var(--ethics-teal) / 0.05), transparent 45%), hsl(var(--background));
+  }
+  .ethics-blue { --ethics-tone: var(--ethics-blue); }
+  .ethics-violet { --ethics-tone: var(--ethics-violet); }
+  .ethics-rose { --ethics-tone: var(--ethics-rose); }
+  .ethics-amber { --ethics-tone: var(--ethics-amber); }
+  .ethics-teal { --ethics-tone: var(--ethics-teal); }
+  .ethics-green { --ethics-tone: var(--ethics-green); }
+  .ethics-category, .ethics-comparison, .ethics-detail-header {
+    background: linear-gradient(135deg, hsl(var(--ethics-tone) / 0.09), hsl(var(--ethics-tone) / 0.03)), hsl(var(--card));
+    border-color: hsl(var(--ethics-tone) / 0.2);
+  }
+  .ethics-category-selected {
+    border-color: hsl(var(--ethics-tone) / 0.8);
+    box-shadow: 0 0 0 2px hsl(var(--ethics-tone) / 0.15);
+  }
+  .ethics-icon { background: hsl(var(--ethics-tone) / 0.12); color: hsl(var(--ethics-tone)); }
+  .ethics-symbol { color: hsl(var(--ethics-tone)); }
+  .ethics-dot { background: hsl(var(--ethics-tone)); }
+  .ethics-topic-selected { background: hsl(var(--ethics-tone) / 0.08); border-color: hsl(var(--ethics-tone) / 0.3); }
+
   .text-gradient {
     @apply bg-clip-text text-transparent;
     background-image: var(--gradient-gold);
