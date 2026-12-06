@@ -1,20 +1,19 @@
+import { describe, expect, it } from "vitest";
 import { filterEthicsTopics } from "./codeOfEthics2026";
 
-function assert(condition: boolean, message: string): void {
-  if (!condition) throw new Error(message);
-}
+describe("Code of Ethics topic search", () => {
+  it("finds clause references and topic keywords", () => {
+    expect(filterEthicsTopics("Clause (8)", "All topics").map(({ id }) => id)).toContain("previous-auditor");
+    expect(filterEthicsTopics("automation bias", "All topics").map(({ id }) => id)).toContain("technology-and-bias");
+  });
 
-const clauseSearch = filterEthicsTopics("Clause (8)", "All topics");
-assert(clauseSearch.some((topic) => topic.id === "previous-auditor"), "Clause search should find Clause (8) guidance");
+  it("combines topic-group and keyword filters", () => {
+    const results = filterEthicsTopics("60", "Audits & fees");
+    expect(results.map(({ id }) => id)).toContain("tax-audit-limit");
+    expect(results.every(({ category }) => category === "Audits & fees")).toBe(true);
+  });
 
-const keywordSearch = filterEthicsTopics("automation bias", "All topics");
-assert(keywordSearch.some((topic) => topic.id === "technology-and-bias"), "Keyword search should find automation-bias guidance");
-
-const categorySearch = filterEthicsTopics("60", "Audits & fees");
-assert(categorySearch.some((topic) => topic.id === "tax-audit-limit"), "Category and keyword filters should find tax-audit guidance");
-assert(categorySearch.every((topic) => topic.category === "Audits & fees"), "Category filter should exclude unrelated topics");
-
-const noResults = filterEthicsTopics("not-a-real-ethics-topic", "All topics");
-assert(noResults.length === 0, "Unmatched searches should return no topics");
-
-console.log("Code of Ethics search checks passed.");
+  it("returns no matches for an unknown term", () => {
+    expect(filterEthicsTopics("not-a-real-ethics-topic", "All topics")).toHaveLength(0);
+  });
+});

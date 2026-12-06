@@ -13,6 +13,7 @@ import {
   Newspaper,
   Images,
   ChevronDown,
+  BookOpenCheck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logoAsset from "@/assets/website-logo.png.asset.json";
@@ -35,6 +36,7 @@ const learnItems = [
   { path: "/responsible-ai", label: "Responsible AI", icon: Scale },
   { path: "/new-practice-areas", label: "New Practice Areas", icon: Lightbulb },
   { path: "/ai-risks", label: "AI Risks & Importance", icon: AlertTriangle },
+  { path: "/code-of-ethics", label: "Code of Ethics (Amendments)", icon: BookOpenCheck },
 ];
 
 const secondaryItems = [

@@ -10,6 +10,18 @@ const aiPoweredTools = [
     desc: "A standalone offline utility to edit, merge and manage PDF files — no internet or subscription required.",
     href: "https://drive.google.com/file/d/1ATR48gUXeKOkDHd1QrKdBwqkeE8rJ6rk/view?usp=sharing",
   },
+  {
+    icon: Bot,
+    title: "Claude-Tally Connector",
+    desc: "Download the Claude-Tally Connector utility.",
+    href: "https://drive.google.com/file/d/1L6QMmkq4kik6-SBNE4pTsaQORyCg1iOT/view?usp=sharing",
+  },
+  {
+    icon: FileSpreadsheet,
+    title: "Bulk ITR Downloader",
+    desc: "Download the Bulk ITR Downloader utility.",
+    href: "https://drive.google.com/file/d/1hyBFx4yWnzaR1OAOQ6FTK6xsg2j2iJLP/view?usp=drive_link",
+  },
 ];
 
 const upcoming = [
@@ -32,8 +44,7 @@ const DownloadToolsPage = () => {
             Download <span className="text-gradient">Tools</span>
           </h1>
           <p className="text-primary-foreground/80 max-w-2xl mx-auto">
-            Downloadable AI tools, utilities and templates developed by CA. Uttam Modi
-            for professionals. Uploads coming shortly.
+            Practical AI tools and utilities for Chartered Accountants and finance professionals.
           </p>
         </div>
       </section>

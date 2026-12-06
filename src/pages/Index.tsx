@@ -44,6 +44,12 @@ const sections = [
     link: "/ai-risks",
   },
   {
+    icon: Scale,
+    title: "Code of Ethics (Amendments)",
+    description: "Search clause-wise comparisons of the 2019 regime and 2026 edition",
+    link: "/code-of-ethics",
+  },
+  {
     icon: Images,
     title: "Gallery",
     description: "Moments from 150+ sessions, workshops and events",

@@ -12,6 +12,7 @@ import AIRisksPage from "./pages/AIRisksPage";
 import DownloadToolsPage from "./pages/DownloadToolsPage";
 import InNewsPage from "./pages/InNewsPage";
 import GalleryPage from "./pages/GalleryPage";
+import CodeOfEthicsPage from "./pages/CodeOfEthicsPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -32,6 +33,7 @@ const App = () => (
           <Route path="/download-tools" element={<DownloadToolsPage />} />
           <Route path="/in-news" element={<InNewsPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/code-of-ethics" element={<CodeOfEthicsPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
